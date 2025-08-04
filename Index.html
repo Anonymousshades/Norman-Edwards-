@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal - Norman Edwards School</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background-color: #fff;
+      color: #222;
+    }
+
+    header {
+      background: #0a0a0a;
+      color: #fff;
+      padding: 1.2rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #fff;
+      text-shadow: none;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      height: 85vh;
+      background: radial-gradient(circle, #000 20%, #1a1a1a 100%);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 4rem 2rem;
+    }
+
+    .cta {
+      background: #f0f0f0;
+      text-align: center;
+    }
+
+    .cta h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta button {
+      background: #0044ff;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .cta button:hover {
+      background: #0033cc;
+    }
+
+    .inventory {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .item {
+      background: #fafafa;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    .item h4 {
+      margin-bottom: 0.5rem;
+    }
+
+    .item button {
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .item button:hover {
+      background: #218838;
+    }
+
+    .testimonials {
+      background: #fff;
+      text-align: center;
+    }
+
+    .testimonial {
+      max-width: 600px;
+      margin: 2rem auto;
+      font-style: italic;
+    }
+
+    footer {
+      background: #0a0a0a;
+      color: #ccc;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    footer nav {
+      margin-bottom: 1rem;
+    }
+
+    footer nav a {
+      color: #aaa;
+      margin: 0 1rem;
+    }
+
+    footer nav a:hover {
+      color: #fff;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Norman Edwards</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#cta">Pay Fees</a>
+      <a href="#shop">Shop</a>
+      <a href="#parent">Parent Zone</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div>
+      <h2>Welcome to the Norman Edwards Student Portal</h2>
+      <p>Your gateway to academics, payments, and resources – built with clarity, speed, and purpose.</p>
+    </div>
+  </section>
+
+  <section class="cta" id="cta">
+    <h3>Pay School Fees and Charges Now</h3>
+    <button>Proceed to Payment</button>
+  </section>
+
+  <section id="shop">
+    <h3 style="text-align:center; font-size: 2rem;">Inventory – Books & Uniform</h3>
+    <div class="inventory">
+      <div class="item">
+        <h4>Math Textbook</h4>
+        <p>₦3,000</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="item">
+        <h4>School Uniform</h4>
+        <p>₦5,500</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="item">
+        <h4>English Workbook</h4>
+        <p>₦2,500</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h3 style="font-size: 2rem;">What Our Students & Parents Say</h3>
+    <div class="testimonial">
+      “Norman Edwards gave my child not just education, but a future. I’m proud to be a part of this family.” – Mrs. Jane M.
+    </div>
+    <div class="testimonial">
+      “The portal is intuitive and fast. Paying fees and checking school resources has never been easier.” – Samuel E., SS2
+    </div>
+  </section>
+
+  <footer id="parent">
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#cta">Pay Fees</a>
+      <a href="#shop">Shop</a>
+      <a href="#parent">Parent Zone</a>
+    </nav>
+    <p>Contact: admin@normanedwards.edu.ng | +234 802 000 0000</p>
+    <p>&copy; 2025 Norman Edwards School. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
